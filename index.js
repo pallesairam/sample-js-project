@@ -16,7 +16,7 @@ function sumArray(arr) {
 }
 
 // Testing the functions in console
-console.log(capitalize("hello world")); // Hello world
+console.log(capitalize("hello world000")); // Hello world
 console.log(sumArray([1, 2, 3, 4])); // 10
 /*
 E:\MURALI\10Days-ReactJS\day2-training\sample-js-project>node script.js
